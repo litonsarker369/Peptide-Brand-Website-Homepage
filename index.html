@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PurePeptides - Premium research peptides and supplements. Highest quality purity, fast shipping, and expert support.">
+    <title>PurePeptides | Premium Research Peptides</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">⚗</span>
+                <span class="logo-text">PurePeptides</span>
+            </a>
+            <nav class="nav" id="nav">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="products.html" class="nav-link">Products</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <button class="cart-btn" id="cartBtn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 6h15l-1.5 9h-12z"/>
+                        <circle cx="9" cy="20" r="1"/>
+                        <circle cx="18" cy="20" r="1"/>
+                        <path d="M6 6L5 3H2"/>
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-bg">
+                <div class="hero-gradient"></div>
+                <div class="hero-pattern"></div>
+            </div>
+            <div class="container hero-inner">
+                <div class="hero-content">
+                    <span class="hero-badge">🔬 Research Grade Quality</span>
+                    <h1 class="hero-title">Premium Peptides for <span class="accent">Advanced Research</span></h1>
+                    <p class="hero-subtitle">Discover our collection of high-purity research peptides. Rigorous testing, superior quality, and fast worldwide shipping.</p>
+                    <div class="hero-ctas">
+                        <a href="#products" class="btn btn-primary">Explore Products</a>
+                        <a href="#about" class="btn btn-secondary">Learn More</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">99.9%</span>
+                            <span class="stat-label">Purity Guaranteed</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">24hr</span>
+                            <span class="stat-label">Fast Shipping</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">5K+</span>
+                            <span class="stat-label">Happy Customers</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-carousel">
+                    <div class="carousel-container" id="heroCarousel">
+                        <div class="carousel-slide active">
+                            <div class="carousel-product">
+                                <img src="assets/tirzepatide.jpg" alt="Tirzepatide" loading="eager">
+                                <span class="carousel-tag">Best Seller</span>
+                                <div class="carousel-info">
+                                    <h3>Tirzepatide</h3>
+                                    <p>$189.00</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-slide">
+                            <div class="carousel-product">
+                                <img src="assets/semax.png" alt="Semax" loading="eager">
+                                <span class="carousel-tag">Popular</span>
+                                <div class="carousel-info">
+                                    <h3>Semax</h3>
+                                    <p>$79.00</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-slide">
+                            <div class="carousel-product">
+                                <img src="assets/mots-c.png" alt="MOTS-c" loading="eager">
+                                <span class="carousel-tag">New</span>
+                                <div class="carousel-info">
+                                    <h3>MOTS-c</h3>
+                                    <p>$129.00</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-slide">
+                            <div class="carousel-product">
+                                <img src="assets/ss-31.png" alt="SS-31" loading="eager">
+                                <span class="carousel-tag">Premium</span>
+                                <div class="carousel-info">
+                                    <h3>SS-31</h3>
+                                    <p>$149.00</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-dots" id="carouselDots"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="products" id="products">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Our Products</span>
+                    <h2 class="section-title">Premium Research Peptides</h2>
+                    <p class="section-subtitle">Browse our selection of high-purity peptides, each lab-tested for maximum quality and efficacy.</p>
+                </div>
+                <div class="product-grid">
+                    <div class="product-card" data-product-id="1">
+                        <div class="product-image">
+                            <img src="assets/tirzepatide.jpg" alt="Tirzepatide" loading="lazy">
+                            <span class="product-badge">Best Seller</span>
+                            <button class="quick-add-btn" onclick="addToCart('Tirzepatide', 189)">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 5v14M5 12h14"/>
+                                </svg>
+                                Quick Add
+                            </button>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Metabolic</span>
+                            <h3 class="product-name">Tirzepatide</h3>
+                            <p class="product-desc">Dual GIP/GLP-1 receptor agonist for metabolic research</p>
+                            <div class="product-footer">
+                                <span class="product-price">$189.00</span>
+                                <button class="add-cart-btn" onclick="addToCart('Tirzepatide', 189)">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card" data-product-id="2">
+                        <div class="product-image">
+                            <img src="assets/semax.png" alt="Semax" loading="lazy">
+                            <span class="product-badge">Popular</span>
+                            <button class="quick-add-btn" onclick="addToCart('Semax', 79)">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 5v14M5 12h14"/>
+                                </svg>
+                                Quick Add
+                            </button>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Cognitive</span>
+                            <h3 class="product-name">Semax</h3>
+                            <p class="product-desc">Nootropic peptide for cognitive enhancement research</p>
+                            <div class="product-footer">
+                                <span class="product-price">$79.00</span>
+                                <button class="add-cart-btn" onclick="addToCart('Semax', 79)">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card" data-product-id="3">
+                        <div class="product-image">
+                            <img src="assets/mots-c.png" alt="MOTS-c" loading="lazy">
+                            <button class="quick-add-btn" onclick="addToCart('MOTS-c', 129)">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 5v14M5 12h14"/>
+                                </svg>
+                                Quick Add
+                            </button>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Mitochondrial</span>
+                            <h3 class="product-name">MOTS-c</h3>
+                            <p class="product-desc">Mitochondrial-derived peptide for metabolic research</p>
+                            <div class="product-footer">
+                                <span class="product-price">$129.00</span>
+                                <button class="add-cart-btn" onclick="addToCart('MOTS-c', 129)">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card" data-product-id="4">
+                        <div class="product-image">
+                            <img src="assets/ss-31.png" alt="SS-31" loading="lazy">
+                            <span class="product-badge">Premium</span>
+                            <button class="quick-add-btn" onclick="addToCart('SS-31', 149)">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 5v14M5 12h14"/>
+                                </svg>
+                                Quick Add
+                            </button>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Anti-Aging</span>
+                            <h3 class="product-name">SS-31</h3>
+                            <p class="product-desc">Mitochondria-targeted peptide for aging research</p>
+                            <div class="product-footer">
+                                <span class="product-price">$149.00</span>
+                                <button class="add-cart-btn" onclick="addToCart('SS-31', 149)">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card" data-product-id="5">
+                        <div class="product-image">
+                            <img src="assets/TB-500.jpg" alt="TB-500" loading="lazy">
+                            <button class="quick-add-btn" onclick="addToCart('TB-500', 99)">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 5v14M5 12h14"/>
+                                </svg>
+                                Quick Add
+                            </button>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Recovery</span>
+                            <h3 class="product-name">TB-500</h3>
+                            <p class="product-desc">Thymosin beta-4 for tissue repair research</p>
+                            <div class="product-footer">
+                                <span class="product-price">$99.00</span>
+                                <button class="add-cart-btn" onclick="addToCart('TB-500', 99)">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card" data-product-id="6">
+                        <div class="product-image">
+                            <img src="assets/5-amino-1 Medium.png" alt="5-Amino-1MQ" loading="lazy">
+                            <button class="quick-add-btn" onclick="addToCart('5-Amino-1MQ', 89)">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 5v14M5 12h14"/>
+                                </svg>
+                                Quick Add
+                            </button>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Metabolic</span>
+                            <h3 class="product-name">5-Amino-1MQ</h3>
+                            <p class="product-desc">NAMPT activator for metabolic research</p>
+                            <div class="product-footer">
+                                <span class="product-price">$89.00</span>
+                                <button class="add-cart-btn" onclick="addToCart('5-Amino-1MQ', 89)">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card" data-product-id="7">
+                        <div class="product-image">
+                            <img src="assets/HCG 5000iu Medium.png" alt="HCG 5000iu" loading="lazy">
+                            <span class="product-badge">Pharmaceutical</span>
+                            <button class="quick-add-btn" onclick="addToCart('HCG 5000iu', 65)">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 5v14M5 12h14"/>
+                                </svg>
+                                Quick Add
+                            </button>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Hormone</span>
+                            <h3 class="product-name">HCG 5000iu</h3>
+                            <p class="product-desc">Human Chorionic Gonadotropin for research</p>
+                            <div class="product-footer">
+                                <span class="product-price">$65.00</span>
+                                <button class="add-cart-btn" onclick="addToCart('HCG 5000iu', 65)">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card" data-product-id="8">
+                        <div class="product-image">
+                            <img src="assets/Oxytocin 2mg Medium.png" alt="Oxytocin 2mg" loading="lazy">
+                            <button class="quick-add-btn" onclick="addToCart('Oxytocin 2mg', 59)">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 5v14M5 12h14"/>
+                                </svg>
+                                Quick Add
+                            </button>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Neuropeptide</span>
+                            <h3 class="product-name">Oxytocin 2mg</h3>
+                            <p class="product-desc">Social bonding peptide for research purposes</p>
+                            <div class="product-footer">
+                                <span class="product-price">$59.00</span>
+                                <button class="add-cart-btn" onclick="addToCart('Oxytocin 2mg', 59)">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="products-cta">
+                    <a href="products.html" class="btn btn-primary">View All Products</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="features" id="about">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Why Choose Us</span>
+                    <h2 class="section-title">The PurePeptides Difference</h2>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 12l2 2 4-4"/>
+                                <circle cx="12" cy="12" r="10"/>
+                            </svg>
+                        </div>
+                        <h3>99.9% Purity Guaranteed</h3>
+                        <p>Every batch is tested by independent third-party labs. Certificate of Analysis available for every product.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="1" y="3" width="15" height="13"/>
+                                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+                                <circle cx="5.5" cy="18.5" r="2.5"/>
+                                <circle cx="18.5" cy="18.5" r="2.5"/>
+                            </svg>
+                        </div>
+                        <h3>Fast Worldwide Shipping</h3>
+                        <p>Same-day dispatch on orders before 2pm. Discreet packaging with cold-chain options available.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            </svg>
+                        </div>
+                        <h3>Quality Assured</h3>
+                        <p>FDA-registered facility. GMP compliant manufacturing. Full traceability from raw material to finished product.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                            </svg>
+                        </div>
+                        <h3>Expert Support</h3>
+                        <p>Our team of scientists and researchers are available to answer your questions Monday-Friday.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials" id="testimonials">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Testimonials</span>
+                    <h2 class="section-title">Trusted by Researchers Worldwide</h2>
+                </div>
+                <div class="testimonial-carousel">
+                    <div class="testimonial-track" id="testimonialTrack">
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <p class="testimonial-text">"Exceptional product quality and purity. The COAs provided gave us complete confidence in our research. Fast shipping to Europe as well."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">DR</div>
+                                <div class="author-info">
+                                    <span class="author-name">Dr. Robert Chen</span>
+                                    <span class="author-title">Research Scientist, Stanford University</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <p class="testimonial-text">"We've been sourcing peptides from PurePeptides for over 2 years. Consistent quality and excellent customer support. Highly recommend."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">SM</div>
+                                <div class="author-info">
+                                    <span class="author-name">Sarah Mitchell</span>
+                                    <span class="author-title">Lab Director, BioTech Labs</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <p class="testimonial-text">"The best peptide supplier we've worked with. Great prices for research-grade products, and the team is always helpful with technical questions."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">JK</div>
+                                <div class="author-info">
+                                    <span class="author-name">James Kim</span>
+                                    <span class="author-title">Principal Investigator, MIT</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <p class="testimonial-text">"Outstanding purity levels. Their TB-500 performed exactly as expected in our tissue regeneration studies. Will order again."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">LP</div>
+                                <div class="author-info">
+                                    <span class="author-name">Dr. Lisa Park</span>
+                                    <span class="author-title">Sports Medicine Researcher</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="testimonial-nav prev" id="testimonialPrev">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M15 18l-6-6 6-6"/>
+                        </svg>
+                    </button>
+                    <button class="testimonial-nav next" id="testimonialNext">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 18l6-6-6-6"/>
+                        </svg>
+                    </button>
+                </div>
+                <div class="testimonial-dots" id="testimonialDots"></div>
+            </div>
+        </section>
+
+        <section class="newsletter">
+            <div class="container">
+                <div class="newsletter-inner">
+                    <div class="newsletter-content">
+                        <h2>Stay Updated</h2>
+                        <p>Subscribe to our newsletter for new product launches, research updates, and exclusive offers.</p>
+                    </div>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <div class="form-group">
+                            <input type="email" placeholder="Enter your email address" required id="emailInput">
+                            <button type="submit" class="btn btn-primary">Subscribe</button>
+                        </div>
+                        <p class="form-message" id="formMessage"></p>
+                    </form>
+                    <div class="trust-badges">
+                        <div class="trust-badge">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                            </svg>
+                            <span>Secure Checkout</span>
+                        </div>
+                        <div class="trust-badge">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            </svg>
+                            <span>Lab Tested</span>
+                        </div>
+                        <div class="trust-badge">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                <polyline points="22 4 12 14.01 9 11.01"/>
+                            </svg>
+                            <span>Money Back Guarantee</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon">⚗</span>
+                        <span class="logo-text">PurePeptides</span>
+                    </a>
+                    <p>Premium research peptides for advanced scientific research. Committed to quality, purity, and customer satisfaction.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="products.html">All Products</a></li>
+                        <li><a href="#">Metabolic Peptides</a></li>
+                        <li><a href="#">Cognitive Peptides</a></li>
+                        <li><a href="#">Recovery Peptides</a></li>
+                        <li><a href="#">Anti-Aging Peptides</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Science</a></li>
+                        <li><a href="#">Quality Assurance</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Certificate of Analysis</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 PurePeptides. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-overlay" id="cartOverlay"></div>
+        <div class="cart-panel">
+            <div class="cart-header">
+                <h3>Shopping Cart</h3>
+                <button class="cart-close" id="cartClose">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 6L6 18M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <div class="cart-empty">
+                    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                        <path d="M6 6h15l-1.5 9h-12z"/>
+                        <circle cx="9" cy="20" r="1"/>
+                        <circle cx="18" cy="20" r="1"/>
+                        <path d="M6 6L5 3H2"/>
+                    </svg>
+                    <p>Your cart is empty</p>
+                </div>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-subtotal">
+                    <span>Subtotal:</span>
+                    <span id="cartSubtotal">$0.00</span>
+                </div>
+                <button class="btn btn-primary checkout-btn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast" id="toast">
+        <span class="toast-message" id="toastMessage">Item added to cart!</span>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
